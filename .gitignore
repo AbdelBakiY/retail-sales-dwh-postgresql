@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets / configuration locale
+.env
+
+# Sorties générées par analytics_dashboard.py
+# (retirez cette ligne pour versionner les graphiques)
+dashboard/
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
